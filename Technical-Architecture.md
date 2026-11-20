@@ -1,5 +1,3 @@
-# Technical Architecture
-
 **Audience:** Product stakeholders seeking context, developers, reviewers, and SCINet technical staff  
 **Status:** Describes the current sandbox architecture and identifies future design directions.  
 **Last reviewed:** November 20, 2026
