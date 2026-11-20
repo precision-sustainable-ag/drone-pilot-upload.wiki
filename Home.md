@@ -12,6 +12,7 @@ This Wiki serves **researchers, product stakeholders, and SCINet operations staf
 
 | If you want to... | Go to... |
 | --- | --- |
+| See the proposed order of upcoming development work | [Development Priorities](Development-Priorities) |
 | Help decide which features matter before a broader release | [[Production Release Roadmap]] |
 | Understand the current image-upload workflow and its limitations | [[User Guide]] |
 | Prepare for a controlled deployment or support the pilot | [[Deployment and Operations]] |
