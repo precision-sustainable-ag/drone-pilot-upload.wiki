@@ -9,6 +9,29 @@ This page is a **product-planning checklist**, not a software specification. It 
 
 The current application supports uploading a complete flight and processing its imagery to produce mapping products. The enhancements below are **proposed**, not promises or announced release dates.
 
+## Downstream integration — Drone Data Viewer ("App 2")
+
+**Status: Requirements discovery — architecture and release scope not yet determined.**
+
+Drone Pilot Upload generates mapping products from uploaded imagery. Researchers also need a way to discover, inspect, and use those products.
+
+The existing [[Drone Data Viewer](https://servood.hpc.ncsu.edu/pun/sys/drone-data-viewer)](https://servood.hpc.ncsu.edu/pun/sys/drone-data-viewer) operates through NC State's Hazel environment, which is separate from USDA SCINet's Atlas and Ceres clusters.
+
+Before committing to a production integration, the project team must determine how the viewer consumes processing results and whether its existing deployment can support the proposed production workflow.
+
+**Open requirements and decisions:**
+
+- [ ] Identify the viewer's technical owner, source repository, deployment configuration, and support responsibilities.
+- [ ] Document how the viewer locates and consumes generated files, metadata, flight identifiers, and processing results.
+- [ ] Evaluate retaining the existing Hazel-hosted viewer versus deploying independent instances on Atlas and Ceres.
+- [ ] Confirm permitted data movement, identity and access controls, storage policies, and institutional governance across the NC State and USDA SCINet environments.
+- [ ] Define what a restricted-production pilot must demonstrate for researchers to successfully access and use processed results.
+- [ ] Establish the approved integration approach, development responsibilities, and release acceptance criteria.
+
+**Release planning:** Amanda, Chris, Mikah, and the appropriate infrastructure stakeholders should agree whether the first restricted pilot requires fully integrated viewer functionality or may use an explicitly approved interim results-access workflow.
+
+The initial deployment must not imply that cross-cluster integration or broader data sharing has already been approved.
+
 ## Proposed release sequence
 
 ### Release 0 — Restricted production pilot | Highest priority
