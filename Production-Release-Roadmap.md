@@ -1,5 +1,3 @@
-# Drone Pilot Upload: Production Release Roadmap
-
 **For Amanda Hulse-Kemp and the PSA project team**  
 **Planning draft — November 20, 2026**
 
