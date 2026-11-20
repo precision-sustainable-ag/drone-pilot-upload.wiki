@@ -1,5 +1,3 @@
-# User Guide
-
 **Audience:** Approved pilot testers and, later, researchers using Drone Pilot Upload  
 **Status:** Explains the current one-shot upload workflow; not yet a general-availability manual.  
 **Last reviewed:** November 20, 2026
