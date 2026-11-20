@@ -14,8 +14,8 @@ This Wiki serves **researchers, product stakeholders, and SCINet operations staf
 | --- | --- |
 | See the proposed order of upcoming development work | [Development Priorities](Development-Priorities) |
 | Help decide which features matter before a broader release | [[Production Release Roadmap]] |
-| Understand the current image-upload workflow and its limitations | [[User Guide]] |
 | Prepare for a controlled deployment or support the pilot | [[Deployment and Operations]] |
+| Understand the current image-upload workflow and its limitations | [[User Guide]] |
 | Understand how the application uses Atlas, Ceres, storage, and job scheduling | [[Technical Architecture]] |
 | Review proposed features, report problems, or follow development progress | [GitHub Issues](https://github.com/precision-sustainable-ag/drone-pilot-upload/issues) |
 | Access the source code and development history | [Source Repository](https://github.com/precision-sustainable-ag/drone-pilot-upload) |
