@@ -16,6 +16,8 @@ This Wiki serves **researchers, product stakeholders, and SCINet operations staf
 | Understand the current image-upload workflow and its limitations | [[User Guide]] |
 | Prepare for a controlled deployment or support the pilot | [[Deployment and Operations]] |
 | Understand how the application uses Atlas, Ceres, storage, and job scheduling | [[Technical Architecture]] |
+| Review proposed features, report problems, or follow development progress | [GitHub Issues](https://github.com/precision-sustainable-ag/drone-pilot-upload/issues) |
+| Access the source code and development history | [Source Repository](https://github.com/precision-sustainable-ag/drone-pilot-upload) |
 
 ## What the application does
 
