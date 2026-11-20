@@ -1,5 +1,3 @@
-# Development Priorities
-
 **Drone Pilot Upload | Proposed working order | Updated November 20, 2026**
 
 This page is a practical, **proposed sequence of work**, not a commitment to particular release dates. It is intended for Amanda Hulse-Kemp, Mikah Pinegar, Chris Reberg-Horton, SCINet partners, and the developer to discuss priorities. Amanda's product guidance and SCINet requirements may change the order.
