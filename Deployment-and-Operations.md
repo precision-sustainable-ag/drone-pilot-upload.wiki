@@ -1,5 +1,3 @@
-# Deployment and Operations
-
 **Audience:** Project maintainers, authorized operators, and USDA/SCINet administrators  
 **Status:** Preparation checklist for a restricted production pilot; **not an authorization to deploy**.  
 **Last reviewed:** November 20, 2026
